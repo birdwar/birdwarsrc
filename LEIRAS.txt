@@ -1,3 +1,31 @@
+BIRD WAR v1.3 — RANDOMIZER UPDATE
+===================================
+Indítás: csomagold ki a teljes ZIP-et, indítsd a START.bat fájlt.
+
+ÚJ TARTALOM
+- Spotify link a főmenüben: a megadott előadói oldal új lapon nyílik meg.
+- Lobby > Játékmód > Randomizer. Körkezdéskor, 30 másodpercenként és egy
+  madár kiiktatásakor az ember másik véletlen fegyvert kap, teljes tárral.
+- 45 fegyver: 1 eredeti AWP, 20 új lőfegyver, 24 közelharci fegyver.
+- Eltérő arcade sebzés, tárméret, támadási sebesség, hatótáv és töltés.
+- Közelharci fegyverek: bal egér, nincs lőszer és újratöltés.
+- A madarak Randomizer módban 100 életerővel indulnak; a tojásos képesség
+  és a Jump Boost megmaradt. Normál és Káosz módban továbbra is AWP van.
+- Minden fegyvernek külön világmodellje és FPS viewmodelje van, kezekkel,
+  lövési visszarúgással, újratöltési vagy közelharci animációval.
+- A feltöltött MeleeWeaponsPack.rar 21 eredeti FBX modellje konvertálva a
+  játék saját WebGL vertex-formátumába, eredeti base-color textúrából mintázott
+  vertex-színekkel. A teljes UV-textúra/normal map nem került át.
+- A GGC-Weapons-main.zip GTA/FiveM YDR/YTD modelljei nincsenek konvertálva;
+  a névlistájuk alapján saját egyszerűsített 3D modellek készültek.
+- 150 skin és 4 szigetes pálya megmaradt; a fegyverskinek az új modelleken is működnek.
+- A fegyverválasztás, sebzés, újratöltés és időzítés a szerveren történik.
+- Teszt: npm test — mindhárom teszt sikeres. A teljes WebGL böngészőteszt
+  a helyi URL környezeti tiltása miatt nem volt lehetséges.
+- A modelltartalom forrása a feltöltött csomag; nyilvános
+  terjesztés előtt ellenőrizd a felhasználási és újraterjesztési jogokat.
+
+--- Korábbi verzió használati útmutatója ---
 BIRD WAR v1.2 — ISLANDS & ABILITIES
 ===================================
 Indítás: csomagold ki a teljes ZIP-et, indítsd a START.bat fájlt.
