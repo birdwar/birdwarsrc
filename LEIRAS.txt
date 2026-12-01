@@ -1,0 +1,80 @@
+﻿BIRD WAR — ISLAND ASSAULT | 1.0 / játszható prototípus
+===================================================
+
+INDÍTÁS (Windows 10/11, 64 bites ajánlott)
+1. A teljes ZIP-et csomagold ki egy saját, írható mappába.
+2. Kattints a START.bat fájlra. Ne futtasd rendszergazdaként.
+3. Első alkalommal, ha nincs Node.js, a program megpróbálja
+   a hivatalos hordozható Node.js 22.x ZIP-et letölteni és
+   ellenőrizni (SHA-256). Nem használ MSI-t vagy npm-et.
+4. Megnyílik a http://localhost:3000 cím az alapértelmezett
+   böngészőben. Ha nem, nyisd meg kézzel Chrome-ban/Edge-ben.
+5. Adj meg egy nevet, válassz csapatot, csatlakozz, indítsd
+   el a kört, majd kattints a FOLYTATÁS gombra az egérhez.
+6. A szerver fekete ablakát hagyd nyitva. Leállítás: Ctrl+C.
+
+HA AZ ELSŐ LETÖLTÉS NEM SIKERÜL (pl. hálózati vagy alkalmazáskorlátozás)
+- Nyisd meg: https://nodejs.org/en/download
+- Windows, v22 LTS, ZIP/Standalone Binary (nem MSI).
+- A gépedhez megfelelő x64, x86 vagy ARM64 verziót válaszd.
+- Csomagold ki a letöltött ZIP-et; a node.exe fájlt másold
+  a játék runtime mappájába (runtime\node.exe).
+- Indítsd újra a START.bat-ot. Ha a gép szabályzata magát
+  a futtatást tiltja, kérj segítséget a rendszergazdától.
+- A játék nem használ külső webes grafikát vagy csomagokat,
+  a runtime megléte után internet nélkül is játszható.
+
+MULTIPLAYER / LAN
+- Maximum 16 valódi játékos; botokkal is játszhatsz egyedül.
+- A gazda START.bat ablakában kiíródnak a helyi IP-címek.
+- A barátok azonos hálózaton a kiírt LAN URL-t nyissák meg
+  (pl. http://192.168.1.23:3000 — csak példa).
+- Nem kell náluk Node.js. Külön névvel/csapattal lépjenek be.
+- A tűzfal vagy a router megakadályozhatja a LAN-hozzáférést.
+  Nem kell tűzfalat kikapcsolni vagy szabályokat megkerülni.
+  A localhost így is működhet. A START_LOCAL_ONLY.bat csak
+  a saját géphez enged hozzáférést. Ne nyisd ki a portot az
+  internet felé; ez helyi, megbízható játékosokra készült.
+- Ha a port foglalt, zárd be a másik BIRD WAR szervert.
+- A lobby gazdája indíthat és visszatérhet a lobbyba.
+  A Kész vagyok jelzés tájékoztató; a gazda bármikor indíthat.
+
+IRÁNYÍTÁS
+Ember: WASD mozgás, egér nézés, Space ugrás, Shift futás,
+       bal egér lövés, jobb egér távcső ki/be, R újratöltés.
+Madár: WASD repülés, egér nézés, Space fel, C le, Shift gyorsítás,
+       bal egér tojásdobás. Fészek közelében tojás utántöltés.
+Mindkettő: Tab ranglista, T chat, Esc egér elengedése.
+A minimap jelzi a saját csapatot és a fészkeket.
+
+SZABÁLYOK
+- 5 perces körök. AWP-találat kiüti a madarat; a robbanó tojás
+  közeli embereket ejt ki. Aranytojásnak nagyobb a hatósugara.
+- Ha minden ember kiesik, madarak nyernek. Ha minden madár
+  kiesik vagy lejár az idő, emberek nyernek. Automatikus csere.
+- Káosz módban végtelen a tojás, kisebb a földi gravitáció.
+- A botok létszáma csapatonként minimumként állítható be.
+- A találatok, a tojásfizika, a körök és a mozgás a szerveren
+  futnak. A kliens interpolálja a kapott állapotot.
+
+MODELLEK / LÁTVÁNY
+- Saját WebGL renderer, Source 2004/GMod jellegű procedurális
+  sziget: homok, szikla, pálmák, faházak, fészkek, felhős ég,
+  hullámzó, az égboltot tükröző víz és köd. Nem valódi Source motor.
+- A felhasználó által feltöltött Spanish esqueleto.rar Source
+  karaktermodelljét és VTF anyagait konvertáltuk. A skeleton.bin
+  a modell nyugalmi pózú háromszög-geometriáját és a textúrákból
+  mintavételezett csúcsszíneket tartalmazza (nem teljes skinning).
+- A gmod_rig.blend Blender 2.79 fájlt nem lehetett Blender
+  nélkül riggelt animációkkal exportálni. A nézetmodell saját
+  egyszerű AWP és kéz, animált visszarúgással/újratöltéssel.
+- A madár, a tojás, a pálya és a hangeffektek procedurálisak.
+- A prototípus nem tartalmaz teljes csontváz-animációkat,
+  rombolható épületeket, változó időjárást vagy több madárfajt.
+- Asztali billentyűzetes/egeres böngésző, WebGL szükséges.
+- A Linuxon futó Node szerver API-ját két külön klienssel
+  teszteltük (csatlakozás, mozgás, tojás, lövés, újratöltés,
+  chat, lobby, botok). A tesztkörnyezet böngészője letiltotta
+  a localhost megnyitását, és az offline böngészőtesztben sem
+  volt elérhető a WebGL. Teljes vizuális és Windows BAT
+  futtatási teszt ezért nem történt.
