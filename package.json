@@ -1,7 +1,8 @@
 {
   "name": "bird-war",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "test": "node tests/smoke.js && node tests/abilities.js"
   }
 }

@@ -1,4 +1,29 @@
-﻿BIRD WAR — ISLAND ASSAULT | 1.0 / játszható prototípus
+BIRD WAR v1.2 — ISLANDS & ABILITIES
+===================================
+Indítás: csomagold ki a teljes ZIP-et, indítsd a START.bat fájlt.
+
+ÚJ TARTALOM
+- 50 AWP skin, 50 madárskin és 50 csontvázskin. Mind ingyenes.
+- Saját procedurális minták (márvány, csík, folt, pikkely, pixel, karbon, stb.).
+- 4 szigetes pálya: Paradise Island, Vulkán-sziget, Jégsziget, Korall-sziget.
+- A gazda a lobbyban kiválaszthatja a pályát, vagy körönként automatikusan váltanak.
+- A kisebb mellékszigetek fészkei repülve érhetők el. Az emberek a főszigeten indulnak.
+- E: madár Tojászápor. 5 tojás szükséges; aktiváláskor mind az öt elfogy,
+  220 ms-onként dob le egyet. A repülés 58%-kal lassul a sorozat idején.
+  8 mp újratöltési idő, tojásokat a fészekben lehet pótolni.
+- E: ember Jump Boost. Talajról indítható, 1,1 mp-es előreugrás,
+  25 egység/mp célsebesség, legfeljebb 27,5 egység akadálymentes úton.
+  Az 5 egységen belüli madarakat ellöki, sebzés nélkül. 10 mp újratöltési idő.
+- Mindkét képesség szerveroldali, a többi játékos is látja a hatását.
+- A régi skinek és beállítások megmaradtak.
+- A Texturelabs weboldalát és felhasználási feltételeit ellenőriztük.
+  A forráskódos csomag nem tartalmaz Texturelabs képfájlokat; saját generált
+  mintákat használ, amelyekhez nem kell külső internetes textúra.
+- Teszt: npm test (Node.js). Kliens–szerver és képességtesztek.
+  A teljes grafikus böngészőteszt nem volt elvégezhető a helyi URL korlátozása miatt.
+
+--- Korábbi verzió használati útmutatója ---
+﻿BIRD WAR — ISLAND ASSAULT | 1.1 / SKIN UPDATE
 ===================================================
 
 INDÍTÁS (Windows 10/11, 64 bites ajánlott)
@@ -78,3 +103,12 @@ MODELLEK / LÁTVÁNY
   a localhost megnyitását, és az offline böngészőtesztben sem
   volt elérhető a WebGL. Teljes vizuális és Windows BAT
   futtatási teszt ezért nem történt.
+
+SKIN MŰHELY — 1.1
+- 9 AWP skin, 9 madárskin és 5 csontvázskin (23 összesen).
+- Csatlakozás előtt vagy a lobbyban választható mindhárom.
+- A választás a böngészőben mentődik, csapatcsere után is megmarad.
+- A többjátékos szerver minden játékosnak elküldi a skineket.
+- A botok véletlenszerű skineket kapnak.
+- Minden skin ingyenes, kizárólag kozmetikai; a sebzés és a mozgás nem változik.
+- Teszt: node tests/smoke.js
